@@ -1,6 +1,6 @@
 ## Windows Essentials 📒
 
-> **Archived:** superseded by [Easyinstall](https://github.com/Kxinha/Easyinstall). Kept for reference.
+> This repository is archived. For a newer bulk installer for Windows, see [Easyinstall](https://github.com/Kxinha/Easyinstall).
 
 A small tool that downloads and installs programs from the internet, handy on a freshly formatted machine when you want to install many programs at once.
 
@@ -30,4 +30,4 @@ Full list:
 
 ![Windows Defender warning](https://i.postimg.cc/25fKhx9K/image.png)
 
-This is just a Windows Defender SmartScreen warning for unsigned executables. The tool works normally.
+It is just a Windows Defender warning 👌 The tool keeps working normally.
