@@ -1,34 +1,33 @@
 ## Windows Essentials 📒
 
-Esse programa que fiz tem o objetivo de baixar e instalar outros programas da internet.
-Isso é ótimo para máquinas recém formatadas, onde se torna útil instalar vários programas ao mesmo tempo.  
+> **Archived:** superseded by [Easyinstall](https://github.com/Kxinha/Easyinstall). Kept for reference.
 
-Não somente isso, mas cada botão é configurável para qualquer coisa, por exemplo executar scripts ou comandos, podendo se adaptar a qualquer automatização.
+A small tool that downloads and installs programs from the internet, handy on a freshly formatted machine when you want to install many programs at once.
 
-## Interface GUI ✅
+Every button is configurable, so it can also run any script or command and adapt to other automation tasks.
 
-Meu programa tem interface GUI simples feito com System.Windows.Forms.
-Utilizei PowerShell Pro Tools disponível no VisualStudioCode para formatação, dimenção e tamanho das janelas.
+## GUI ✅
 
-## Que programas ele tem atualmente? ❓
+A simple GUI built with System.Windows.Forms. The window layout was made with PowerShell Pro Tools for VS Code.
 
-Segue lista completa:  
-  
-![Texto alternativo](https://i.postimg.cc/5tKHcHVf/Programas.png)
+## Which programs does it include? ❓
 
-### Conformidade e Compatibilidade
+Full list:
 
-- Scripts escritos em PowerShell 5.1
-- Apenas Windows 10/11+ ou Server 2019/2025+
+![Program list](https://i.postimg.cc/5tKHcHVf/Programas.png)
 
-### Conversão Executável
+### Compatibility
 
-- Convertíveis em `.exe`
-- Ferramenta recomendada: [ps2exe](https://github.com/MScholtes/PS2EXE).
+- Written in PowerShell 5.1
+- Windows 10/11+ or Server 2019/2025+ only
 
-## Aviso de Segurança ⚠️
+### Building an executable
 
-![Texto alternativo](https://i.postimg.cc/25fKhx9K/image.png)
-  
-É apenas um aviso do Windows Defender 👌  
-A ferramenta vai continuar funcionando normalmente.
+- Can be converted to `.exe`
+- Recommended tool: [ps2exe](https://github.com/MScholtes/PS2EXE)
+
+## Security warning ⚠️
+
+![Windows Defender warning](https://i.postimg.cc/25fKhx9K/image.png)
+
+This is just a Windows Defender SmartScreen warning for unsigned executables. The tool works normally.
